@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+}
+
+.top-line {
+    background: #050505;
+    color: #aaa;
+    padding: 8px 10%;
+    display: flex;
+    justify-content: space-between;
+    font: 11px "Post No Bills Jaffna", sans-serif;
+}
+
+.header {
+    background: #111;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font: 11px Arial, sans-serif;
+    padding: 18px 12px;
+}
+
+nav a:hover {
+    background: #333;
+}
+
+.first-screen {
+    min-height: 520px;
+    background: linear-gradient(#0008, #0008), url('начальная картинка.jpg') center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.brand-box {
+    border: 3px solid white;
+    width: 210px;
+    height: 210px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.brand-box h1 {
+    font-size: 34px;
+}
+
+.brand-box p {
+    font: 13px Post No Bills Jaffna, sans-serif;
+    margin-top: 8px;
+}
+
+.intro {
+    max-width: 650px;
+    font: 12px/1.7 Post No Bills Jaffna, sans-serif;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 25px;
+    text-align: center;
+}
+
+.season-row, .collection-row {
+    display: flex;
+}
+
+.season {
+    width: 54%;
+    padding: 55px 4%;
+    text-align: center;
+}
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: #777;
+    margin: 25px auto;
+}
+
+.watch-list {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.watch {
+    text-align: left;
+    flex: 1;
+    min-width: 0;
+}
+
+.watch img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #191919;
+}
+
+.watch p {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.watch span {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.new-collection {
+    width: 46%;
+    min-height: 440px;
+    background: linear-gradient(#0005, #0005), url('вторая картинка.jpg') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 50px 15px;
+}
+
+.new-collection a, .collection-text a {
+    color: white;
+    border: 1px solid white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font: 12px Arial, sans-serif;
+    margin-top: 25px;
+}
+
+.suit-photo {
+    width: 46%;
+    min-height: 430px;
+    background: url('картинка 3.png') center/cover;
+}
+
+.collection-text {
+    width: 54%;
+    padding: 70px 8%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.collection-text p {
+    font: 12px/1.8 Arial, sans-serif;
+    max-width: 430px;
+}
+
+.new-goods {
+    padding: 70px 10%;
+}
+
+.goods-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 15px;
+    max-width: 850px;
+    margin: 40px auto 0;
+}
+
+.goods-grid .watch img {
+    height: 190px;
+}
+
+.brands {
+    background: #111;
+    padding: 55px 10%;
+    text-align: center;
+}
+
+.brand-names {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+
+.brand-names img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer {
+    background: linear-gradient(#000b, #000b), url('dbe6ba6ac320e5d324022acfeff6e39b.jpg') center/cover;
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.footer h3 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.footer p {
+    font: 12px/1.7 Arial, sans-serif;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.categories span {
+    background: #222;
+    padding: 10px;
+    font: 11px Arial, sans-serif;
+}
+
+form {
+    display: flex;
+    margin-top: 20px;
+}
+
+input {
+    width: 60%;
+    padding: 12px;
+    border: 0;
+}
+
+button {
+    background: #000;
+    color: white;
+    border: 0;
+    padding: 12px;
+    font-size: 10px;
+}
+
+.bottom-line {
+    background: #050505;
+    padding: 12px 10%;
+    font: 10px Arial, sans-serif;
+    color: #aaa;
+}
+
+.bottom-line span {
+    float: right;
+}
+
+@media (max-width: 700px) {
+    .top-line {
+        display: none;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .season-row, .collection-row {
+        flex-direction: column;
+    }
+
+    .season, .new-collection, .suit-photo, .collection-text {
+        width: 100%;
+    }
+
+    .watch-list {
+        gap: 10px;
+    }
+
+    .watch img {
+        height: 130px;
+    }
+
+    .goods-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+    }
+}
