@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PORTEN — каталог классических мужских часов и аксессуаров, сезонные коллекции и новые поступления.">
+  <meta name="keywords" content="PORTEN, мужские часы, классические часы, наручные часы, аксессуары">
+  <title>PORTEN — Мужские часы и аксессуары</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/post-no-bills-jaffna" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="top-line">
+      <div class="container top-inner">
+        <p><i class="fa fa-phone" aria-hidden="true"></i> 8 (812) 123-45-67 <span> | Работаем 7 дней в неделю | 9:00 — 18:00</span></p>
+        <button type="button" class="demo"><i class="fa fa-login" aria-hidden="true"></i> Войти / Регистрация</button>
+      </div>
+    </div>
+    <div class="nav-line">
+      <div class="container nav-inner">
+        <a href="#top" class="logo">PORTEN</a>
+        <button id="menu-button" class="menu-button" type="button" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false">☰</button>
+        <nav id="navigation" aria-label="Главное меню">
+          <button type="button" id="favorites-button" aria-pressed="false">Понравилось</button>
+          <button type="button" class="demo">Личный кабинет</button>
+          <button type="button" class="demo">Настройки</button>
+        </nav>
+        <div class="nav-actions">
+          <button type="button" id="cart-button" aria-label="Корзина"><i class="fa fa-cart" aria-hidden="true"></i><span id="cart-count" hidden>0</span></button>
+          <button type="button" id="search-button" aria-label="Поиск" aria-controls="search-panel" aria-expanded="false"><i class="fa fa-search" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </div>
+    
+  </header>
+  <main>
+    <section class="hero" aria-label="Магазин PORTEN">
+      <div class="hero-logo">
+        <h1 class="logo">PORTEN</h1>
+        <p>Санкт-Петербург</p>
+      </div>
+      <p class="hero-description">Классический стиль начинается с деталей. PORTEN представляет мужские наручные часы и аксессуары, которые дополняют образ и подчёркивают индивидуальность. В коллекциях представлены модели для повседневных встреч, деловых мероприятий и особых случаев. Выберите часы, которые станут частью вашей истории.</p>
+    </section>
+    <section class="season-row" id="season" aria-label="Сезон и новая коллекция">
+      <div class="season">
+        <h2 class="section-title">Сезон 2020/21</h2>
+        <div class="season-products">
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        </div>
+      </div>
+      <div class="new-collection">
+        <h2 class="section-title">Новая коллекция</h2>
+        <a class="outline" href="#catalog">Каталог</a>
+      </div>
+    </section>
+    <section class="collection-row" id="collection">
+      <img class="collection-photo" src="assets/collection-2018.jpg" alt="Мужской классический костюм">
+      <div class="collection-description">
+        <h2 class="section-title">Коллекция 2018</h2>
+        <p>Коллекция объединяет традиции часового искусства и современное понимание мужского стиля. Аккуратные линии корпуса, выразительные циферблаты и кожаные ремешки подойдут к классическому костюму и повседневной одежде. Каждая модель помогает подчеркнуть характер владельца. Откройте для себя коллекцию часов и найдите аксессуар для любого случая.</p>
+        <a class="outline" href="#catalog">Посмотреть коллекцию</a>
+      </div>
+    </section>
+    <section class="arrivals container" id="catalog">
+      <h2 class="section-title">Новые поступления</h2>
+      <p id="catalog-status" role="status" hidden></p>
+      <div class="catalog-grid" id="catalog-grid">
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+        <article class="product">
+          <button type="button" class="product-image" aria-label="Добавить Louis XVI ATHOS в корзину">
+            <img src="assets/watch.png" alt="Наручные часы Louis XVI ATHOS">
+          </button>
+          <div class="product-details">
+            <h3>Louis XVI ATHOS</h3>
+          </div>
+          <p>165 000 руб.</p>
+        </article>
+      </div>
+    </section>
+    <section class="brands">
+      <div class="container">
+        <h2 class="section-title">Наши бренды</h2>
+        <div class="brands-grid">
+          <img src="assets/brand.png" alt="COCO Fine Jewelry" loading="lazy">
+          <img src="assets/brand.png" alt="COCO Fine Jewelry" loading="lazy">
+          <img src="assets/brand.png" alt="COCO Fine Jewelry" loading="lazy">
+          <img src="assets/brand.png" alt="COCO Fine Jewelry" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <section>
+          <h2>О магазине</h2>
+          <p>PORTEN — магазин мужских часов и классических аксессуаров. Здесь можно познакомиться с сезонными коллекциями, подобрать часы к деловому образу и найти подарок близкому человеку. Мы ценим внимание к деталям и лаконичный стиль.</p>
+        </section>
+        <section>
+          <h2>Категории</h2>
+          <div class="categories">
+            <a href="#catalog">часы</a>
+            <button type="button" class="demo-category">браслеты</button>
+            <button type="button" class="demo-category">ремни</button>
+            <button type="button" class="demo-category">ювелирные изделия</button>
+            <button type="button" class="demo-category">запонки</button>
+          </div>
+        </section>
+        <section>
+          <h2>Рассылка</h2>
+          <p>Подпишитесь, чтобы узнавать о новых коллекциях, поступлениях и специальных предложениях.</p>
+          <form id="newsletter-form">
+            <label for="email" class="visually-hidden">Ваша почта</label>
+            <input id="email" type="email" placeholder="Ваша почта" required>
+            <button type="submit">Подписаться</button>
+          </form>
+          <p id="newsletter-status" role="status"></p>
+        </section>
+      </div>
+    </div>
+    <div class="last-line">
+      <div class="container last-inner">
+        <p>© 2020 Все права защищены</p>
+        <span>Сделано Figma.info</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

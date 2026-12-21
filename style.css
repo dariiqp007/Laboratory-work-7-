@@ -1,0 +1,838 @@
+/* --- БАЗОВЫЕ СТИЛИ --- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "PT Sans", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1110px;
+  padding-left: 30px;
+  padding-right: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* --- ИКОНКИ --- */
+.fa {
+  font-style: normal;
+}
+
+.fa-phone::before {
+  content: "☎";
+}
+
+.fa-login::before {
+  content: "↪";
+}
+
+.fa-cart::before {
+  content: "🛒";
+}
+
+.fa-search::before {
+  content: "🔍";
+}
+
+/* --- ВЕРХНЯЯ ПОЛОСА И НАВИГАЦИЯ --- */
+.top-line {
+    width: 100%;
+  min-height: 40px;
+  background-color: #000000;
+  color: #969696;
+   font-family: "PT Sans", Arial, sans-serif;
+  font-size: 10px;
+}
+
+.top-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  gap: 17px;
+  padding-left: 30px;
+  padding-right: 30px;
+
+}
+
+.top-inner i {
+  margin-right: 8px;
+}
+
+.top-inner button:hover {
+  color: #ffffff;
+}
+
+.nav-line {
+  background-color: #0f0f0f;
+}
+
+.nav-inner {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;
+  gap: 25px;
+   padding-left: 30px;
+  padding-right: 30px;
+}
+
+.logo {
+  font-family: "Post No Bills Jaffna", Impact, sans-serif;
+  
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+
+nav {
+  display: flex;
+  align-items: stretch;
+  margin-left: auto;
+}
+
+nav button {
+  padding: 25px 16px;
+  color: #969696;
+  font-size: 13px;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+
+nav button:first-child,
+nav button:hover,
+nav button[aria-pressed="true"] {
+  background-color: #1f1f1f;
+  color: #ffffff;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: 10px;
+}
+
+.nav-actions button {
+  position: relative;
+  font-size: 16px;
+}
+
+#cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 10px;
+}
+
+.menu-button {
+  display: none;
+  font-size: 22px;
+}
+
+.search-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.search-panel input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  background-color: #191b1c;
+  border: 1px solid #969696;
+}
+
+/* --- ЗАГОЛОВКИ И КНОПКИ --- */
+.section-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 1px;
+  margin: 28px auto 36px;
+  background-color: #ffffff;
+}
+
+.outline {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid #ffffff;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.outline:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* --- ГЛАВНЫЙ ЭКРАН (HERO) --- */
+.hero {
+  width: 100%;
+  min-height: 810px;
+  padding: 96px 20px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 92px;
+  text-align: center;
+  background: linear-gradient(rgba(15, 15, 15, 0.5), rgba(15, 15, 15, 0.5)), url("assets/hero.jpg") center / cover no-repeat;
+}
+
+.hero-logo {
+  width: 320px;
+  height: 320px;
+  border: 3px solid #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo h1 {
+  width: 185px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #ffffff;
+  font-size: 64px;
+  line-height: 1.05;
+}
+
+.hero-logo p {
+  margin-top: 8px;
+  font-size: 20px;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.hero-description {
+  max-width: 730px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+/* --- СЕЗОН 2020/21 И НОВАЯ КОЛЛЕКЦИЯ --- */
+.season-row {
+  display: grid;
+  grid-template-columns: 1040fr 880fr;
+}
+
+.season {
+  min-height: 620px;
+  padding: 64px 56px 64px 75px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.season-products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.product {
+  min-width: 0;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  padding: 32px 16px;
+  background-color: #191b1c;
+}
+
+.product-image:hover {
+  background-color: #25282a;
+}
+
+.product-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.product-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.product h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.product p {
+  margin-top: 6px;
+  color: #d0d0d0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.new-collection {
+  width: 100%;
+  min-height: 620px;
+  padding: 44px 20px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: linear-gradient(rgba(15, 15, 15, 0.5), rgba(15, 15, 15, 0.5)), url("assets/new-collection.jpg") center / cover no-repeat;
+}
+
+.new-collection .section-title::after {
+  margin: 22px auto 24px;
+}
+
+/* --- КОЛЛЕКЦИЯ 2018 --- */
+.collection-row {
+  display: grid;
+  grid-template-columns: 880fr 1040fr;
+}
+
+.collection-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  object-fit: cover;
+  filter: brightness(0.55);
+}
+
+.collection-description {
+  min-height: 520px;
+  padding: 64px 28px 64px 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.collection-description .section-title {
+  font-weight: 400;
+}
+
+.collection-description .section-title::after {
+  margin: 28px auto;
+}
+
+.collection-description p {
+  max-width: 440px;
+  margin-bottom: 40px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* --- НОВЫЕ ПОСТУПЛЕНИЯ --- */
+.arrivals {
+  padding-top: 84px;
+  padding-bottom: 100px;
+}
+
+.arrivals .section-title::after {
+  margin: 28px auto 52px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+#catalog-status {
+  margin-bottom: 20px;
+  color: #d0d0d0;
+  text-align: center;
+}
+
+/* --- НАШИ БРЕНДЫ --- */
+.brands {
+  padding: 48px 0 60px;
+  background-color: #0f0f0f;
+}
+
+.brands .section-title::after {
+  margin: 28px auto 32px;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+
+.brands-grid img {
+  width: 100%;
+}
+
+/* --- ПОДВАЛ --- */
+.footer-main {
+  width: 100%;
+  min-height: 340px;
+  padding: 56px 0 68px;
+  background: linear-gradient(rgba(15, 15, 15, 0.85), rgba(15, 15, 15, 0.85)), url("assets/footer.jpg") center / cover no-repeat;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.footer-grid h2 {
+  margin-bottom: 24px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.footer-grid p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+}
+
+.categories a,
+.categories button {
+  padding: 8px 16px;
+  background-color: #0f0f0f;
+  font-size: 13px;
+}
+
+.categories a:hover,
+.categories button:hover {
+  background-color: #333333;
+}
+
+#newsletter-form {
+  display: flex;
+  margin-top: 24px;
+}
+
+#newsletter-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 0;
+  background-color: rgba(255, 255, 255, 0.4);
+  font-size: 13px;
+}
+
+#newsletter-form input::placeholder {
+  color: #eeeeee;
+}
+
+#newsletter-form button {
+  padding: 8px 16px;
+  background-color: #0f0f0f;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#newsletter-status {
+  margin-top: 10px;
+}
+
+.last-line {
+  background-color: #0f0f0f;
+  color: #d0d0d0;
+  font-size: 12px;
+}
+
+.last-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  gap: 12px;
+}
+
+/* --- АДАПТИВНОСТЬ --- */
+@media screen and (max-width: 1200px) {
+  .hero {
+    min-height: 640px;
+    gap: 64px;
+  }
+
+  .season {
+    min-height: auto;
+    padding: 48px 4%;
+  }
+
+  .season-products {
+    gap: 16px;
+  }
+
+  .product-image {
+    padding: 20px 10px;
+  }
+
+  .new-collection {
+    min-height: 500px;
+  }
+
+  .collection-photo,
+  .collection-description {
+    min-height: 440px;
+  }
+
+  .product h3 {
+    font-size: 15px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .top-inner,
+  .nav-inner {
+    gap: 12px;
+  }
+
+  nav button {
+    padding: 20px 10px;
+    font-size: 12px;
+  }
+
+  .nav-actions {
+    gap: 14px;
+    margin-left: 0;
+  }
+
+  .hero {
+    min-height: 540px;
+    gap: 44px;
+    padding-top: 56px;
+  }
+
+  .season-row,
+  .collection-row {
+    grid-template-columns: 1fr;
+  }
+
+  .season {
+    padding: 48px 20px;
+  }
+
+  .season-products {
+    gap: 16px;
+  }
+
+  .new-collection {
+    min-height: 420px;
+    padding-bottom: 48px;
+  }
+
+  .collection-photo {
+    min-height: 0;
+    max-height: 420px;
+  }
+
+  .collection-description {
+    min-height: auto;
+    padding: 48px 20px;
+  }
+
+  .catalog-grid,
+  .brands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .arrivals {
+    padding-top: 60px;
+    padding-bottom: 68px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .top-inner {
+    min-height: 36px;
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .top-inner p span {
+    display: none;
+  }
+
+  .nav-inner {
+    min-height: 58px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .menu-button {
+    display: block;
+    margin-left: auto;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    background-color: #0f0f0f;
+  }
+
+  nav.open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav button {
+    padding: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 36px 16px;
+    gap: 32px;
+  }
+
+  .hero-logo {
+    width: 210px;
+    height: 210px;
+    border-width: 2px;
+  }
+
+  .hero-logo h1 {
+    width: auto;
+    font-size: 44px;
+  }
+
+  .hero-logo p {
+    font-size: 14px;
+  }
+
+  .hero-description {
+    font-size: 12px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .section-title::after,
+  .arrivals .section-title::after {
+    margin: 20px auto 24px;
+  }
+
+  .season {
+    padding: 36px 14px;
+  }
+
+  .season-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 10px;
+  }
+
+  .new-collection {
+    min-height: 320px;
+    padding-bottom: 32px;
+  }
+
+  .outline {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .collection-description {
+    padding: 36px 14px;
+  }
+
+  .collection-description p {
+    margin-bottom: 24px;
+  }
+
+  .arrivals {
+    padding-top: 36px;
+    padding-bottom: 40px;
+  }
+
+  .catalog-grid {
+    gap: 20px 10px;
+  }
+
+  .product-details {
+    margin-top: 10px;
+  }
+
+  .product h3,
+  .product p {
+    font-size: 12px;
+  }
+
+  .brands {
+    padding: 36px 0;
+  }
+
+  .footer-main {
+    padding: 36px 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid h2 {
+    margin-bottom: 16px;
+  }
+
+  .last-inner {
+    font-size: 10px;
+  }
+}
+/* Верхняя полоса и меню */
+@media screen and (min-width: 1201px) {
+  .top-line .container,
+  .nav-line .container {
+    max-width: 980px;
+  }
+
+  .top-inner {
+    min-height: 40px;
+  }
+
+  .nav-inner {
+    min-height: 80px;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  nav button {
+    padding: 21px 12px;
+    font-size: 15px;
+  }
+
+  .nav-actions {
+    gap: 20px;
+  }
+
+  /* Главный экран */
+  .hero {
+    min-height: 610px;
+    padding: 80px 20px 60px;
+    gap: 56px;
+  }
+
+  .hero-logo {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-logo h1 {
+    width: 170px;
+    font-size: 56px;
+  }
+
+  .hero-logo p {
+    font-size: 19px;
+  }
+
+  .hero-description {
+    max-width: 550px;
+    font-size: 12px;
+  }
+}
